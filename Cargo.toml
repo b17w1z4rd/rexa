@@ -1,0 +1,12 @@
+[package]
+name = "rexa"
+version = "0.1.0"
+edition = "2021"
+description = "A linear-time regular expression engine: Thompson NFA, Pike VM with captures, and a lazily-built DFA"
+license = "MIT"
+repository = "https://github.com/b17w1z4rd/rexa"
+
+[dependencies]
+
+[profile.release]
+debug = true
